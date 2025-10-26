@@ -36,8 +36,8 @@ const App: Component = (props: { children: Element }) => {
         </ul>
       </nav>
 
-      <main class="max-w-2xl mx-auto h-screen flex flex-col justify-center px-4">
-        <h1 class="text-5xl mx-auto mb-8 text-slate-600 font-light">Welcome to my Solid app!</h1>
+      <main class="max-w-4xl mx-auto h-screen flex flex-col justify-center px-4">
+        <h1 class="text-5xl mx-auto mb-8 text-slate-600 font-light">Logistics Email Assistant</h1>
         <Suspense>{props.children}</Suspense>
       </main>
     </div>
